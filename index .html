@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Creative Studio creates accessible, responsive digital experiences and websites.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Creative Studio | Accessible Digital Experiences</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home" aria-label="Creative Studio home">Creative<span>Studio.</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero container" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">CREATIVE IDEAS. REAL RESULTS.</p>
+        <h1 id="hero-title">We build digital experiences that <span>matter.</span></h1>
+        <p>We help ambitious brands grow through thoughtful design, modern websites, and clear digital strategy.</p>
+        <a class="button-link" href="#projects">Explore our work</a>
+      </div>
+      <div class="hero-media">
+        <img
+          src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=75"
+          alt="Bright, modern creative workspace with desks and office chairs"
+          width="1000"
+          height="667"
+          fetchpriority="high"
+          decoding="async">
+      </div>
+    </section>
+
+    <section class="section container" id="about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="eyebrow">WHO WE ARE</p>
+        <h2 id="about-title">Ideas become impact.</h2>
+      </div>
+      <p class="section-copy">Creative Studio is a fictional digital agency focused on building useful, accessible, and engaging online experiences for growing businesses.</p>
+    </section>
+
+    <section class="section section-muted" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">WHAT WE DO</p>
+          <h2 id="services-title">Our services</h2>
+        </div>
+        <div class="card-grid">
+          <article class="info-card">
+            <h3>Web Development</h3>
+            <p>Responsive and user-friendly websites built for different screens and devices.</p>
+          </article>
+          <article class="info-card">
+            <h3>UI/UX Design</h3>
+            <p>Clear and attractive interfaces designed around user needs and accessibility.</p>
+          </article>
+          <article class="info-card">
+            <h3>Digital Marketing</h3>
+            <p>Thoughtful digital campaigns that help brands connect with their audiences.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <p class="eyebrow">SELECTED WORK</p>
+        <h2 id="projects-title">Recent projects</h2>
+      </div>
+      <div class="card-grid">
+        <article class="project-card">
+          <img
+            src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70"
+            alt="Laptop displaying a business analytics dashboard"
+            width="800"
+            height="533"
+            loading="lazy"
+            decoding="async">
+          <div class="card-content"><p class="category">WEB DEVELOPMENT</p><h3>Business Dashboard</h3></div>
+        </article>
+        <article class="project-card">
+          <img
+            src="https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=800&q=70"
+            alt="Designer working with colourful visual design materials"
+            width="800"
+            height="533"
+            loading="lazy"
+            decoding="async">
+          <div class="card-content"><p class="category">DESIGN</p><h3>Brand Identity</h3></div>
+        </article>
+        <article class="project-card">
+          <img
+            src="https://images.unsplash.com/photo-1557838923-2985c318be48?auto=format&fit=crop&w=800&q=70"
+            alt="Marketing team discussing a campaign around a table"
+            width="800"
+            height="533"
+            loading="lazy"
+            decoding="async">
+          <div class="card-content"><p class="category">MARKETING</p><h3>Campaign Launch</h3></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div>
+          <p class="eyebrow">LET'S TALK</p>
+          <h2 id="contact-title">Have a project in mind?</h2>
+          <p class="section-copy">Contact our team using the details below. This sample page does not submit or store form data.</p>
+          <p><a class="contact-link" href="mailto:hello@example.com">hello@example.com</a></p>
+        </div>
+        <div class="contact-note">
+          <h3>Our commitment</h3>
+          <p>We aim to make every digital experience understandable, usable, and welcoming to a wide range of people.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Creative Studio. Student demonstration project.</p>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
